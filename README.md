@@ -577,7 +577,7 @@ pytest tests/test_fraud_detection.py -v
 
 | Fraud Flag Dashboard | Audit Log View |
 |---|---|
-| ![Fraud](screenshots/fraud_dashboard.png) | ![Audit](screenshots/audit_log.png) |
+| ![Fraud](outputs/roc_curve.png) | ![Audit](outputs/dataanalayis.png) |
 
 > API docs auto-generated at `/docs` via FastAPI + Swagger UI.
 
